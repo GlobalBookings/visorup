@@ -5298,6 +5298,7 @@ class VisorUpSite {
             '</div>' +
             '<h3 class="detail-heading" style="margin-top:32px">The Team</h3>' +
             '<p class="detail-text">VisorUp is run by a small team of motorcycle enthusiasts based in the UK. Between us we\'ve ridden tens of thousands of miles across Britain on everything from sportbikes to adventure bikes. We know which roads make you grin, which campsites have the best views, and which pubs serve the best pint after a long day in the saddle.</p>' +
+            '<p class="detail-text">Developed by <a href="https://spiresdigital.ca/">Spires Digital</a></p>' +
             '<p class="detail-text">We\'re always adding new routes, new POIs, and new features. If you\'ve got a suggestion, a correction, or a road we absolutely must ride, <a href="/contact" style="color:var(--accent)">get in touch</a>.</p>' +
           '</div>' +
           '<div class="detail-sidebar">' +
